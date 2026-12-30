@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Preview: keep this line until launch. See "Launch" in the README. -->
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Chernov Analytics: IT and AI markets, country by country</title>
+<meta name="description" content="Research on IT and AI markets, country by country, with the source behind every number.">
+<meta name="theme-color" content="#05070b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ambient" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Chernov Analytics, back to top">
+    <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke-linejoin="round"><path d="M16 17l12 5.5-12 5.5L4 22.5z" stroke="#c9a96e" stroke-width="1.5"/><path d="M16 10.5l12 5.5-12 5.5L4 16z" stroke="#5cbeff" stroke-width="1.5" fill="#05070b"/><path d="M16 4l12 5.5L16 15 4 9.5z" stroke="#c3e6ff" stroke-width="1.5" fill="#05070b"/></svg>
+    <span>Chernov Analytics</span>
+  </a>
+  <ul>
+    <li><a class="link" href="#gap">The gap</a></li>
+    <li><a class="link" href="#stack">The stack</a></li>
+    <li><a class="link" href="#method">Method</a></li>
+    <li><a class="link" href="#sample">Sample</a></li>
+    <li><a class="link" href="#reports">Reports</a></li>
+  </ul>
+  <a class="btn sm primary" href="#sample"><span>Try the sample</span><span class="arr">→</span></a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="beam b1"></div><div class="beam b2"></div>
+  <canvas id="slabs3d" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="eyebrow" data-hero><span class="dot"></span>Preview, not launched yet</div>
+      <h1>
+        <span class="line"><span>One technology.</span></span>
+        <span class="line"><span>Many <em class="accent">markets.</em></span></span>
+        <span class="line sm"><span>Averages hide the <i>difference.</i></span></span>
+      </h1>
+      <p class="hero-sub" data-hero>We research IT and AI markets country by country, from data centres to agents, and show the source behind every number.</p>
+      <div class="cta" data-hero>
+        <a class="btn primary" href="#sample"><span>Try the sample</span><span class="arr">→</span></a>
+        <a class="btn" href="#stack"><span>See what we cover</span><span class="arr">→</span></a>
+      </div>
+      <div class="hero-stats" data-hero>
+        <div><b><span data-fig="top">42.0</span>%</b><span>Denmark</span></div>
+        <div><b><span data-fig="eu">20.0</span>%</b><span>EU average</span></div>
+        <div><b><span data-fig="bottom">5.2</span>%</b><span>Romania</span></div>
+        <small>Enterprises using at least one AI technology, 2025. Eurostat.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gap" class="sec">
+  <div class="wrap">
+    <div class="problem-head">
+      <div>
+        <div class="kicker" data-reveal>The gap</div>
+        <h2 data-reveal>One continent.<br><em>Many speeds.</em></h2>
+      </div>
+      <p class="lede" data-reveal>Europe is often reported as one market. The official statistics show something else: companies in the leading country are eight times as likely to use AI as companies in the last one.</p>
+    </div>
+    <div class="eight">
+      <article class="glass ratio" data-reveal>
+        <div class="cap-top">Denmark ÷ Romania</div>
+        <div class="big"><span data-fig="ratio">8</span><sup>×</sup></div>
+        <p>A plan built on the European average fits neither of them.</p>
+      </article>
+      <article class="glass" data-reveal>
+        <div class="chart-h"><h3 id="cols-t">Enterprises using AI, % by country</h3><div class="seg-c" id="years" role="group" aria-label="Year"></div></div>
+        <div class="cols" id="cols" role="group" aria-labelledby="cols-t"></div>
+        <div class="codes" id="codes" aria-hidden="true"></div>
+        <p class="read" id="read" aria-live="polite"></p>
+        <details><summary>Show the table</summary><div class="tw"><table id="table"></table></div></details>
+      </article>
+    </div>
+    <p class="src">Source: Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table" rel="noopener">isoc_eb_ai</a>, enterprises with 10 or more persons employed, without the financial sector. <span data-fig="countries">33</span> countries with 2025 data. Some countries changed their method between years.</p>
+  </div>
+</section>
+
+<section id="stack" class="sec">
+  <div class="wrap st-intro">
+    <div class="kicker" data-reveal>What we cover</div>
+    <h2 data-reveal>AI is a stack.<br><em>We read all of it.</em></h2>
+  </div>
+  <div class="st-track" id="track">
+    <div class="st-stick">
+      <div class="wrap st-grid">
+        <div>
+          <div class="st-panels" id="panels">
+            <article class="st-p on"><h3>Energy</h3><p>Power, grid connections, cooling and the buildings that house data centres.</p><p class="ask">Can this country power what it wants to run?</p></article>
+            <article class="st-p"><h3>Chips</h3><p>Accelerators, memory, packaging and the plants that make them.</p><p class="ask">Who can get hardware here, and on what terms?</p></article>
+            <article class="st-p"><h3>Compute</h3><p>Global, specialist and sovereign clouds, and rented GPUs.</p><p class="ask">Where do local companies run their workloads?</p></article>
+            <article class="st-p"><h3>Models</h3><p>Model developers, open weights and access to models.</p><p class="ask">Whose models are used, and which language do they speak well?</p></article>
+            <article class="st-p"><h3>Inference</h3><p>Platforms that serve, route and watch over models in production.</p><p class="ask">What does it cost to run AI every day?</p></article>
+            <article class="st-p"><h3>Agents</h3><p>Agent platforms, tools, memory, integration and control.</p><p class="ask">What is in production, and what is still a pilot?</p></article>
+            <article class="st-p"><h3>Applications</h3><p>Enterprise software, industry solutions and ready-made agents.</p><p class="ask">What do companies pay for?</p></article>
+            <article class="st-p"><h3>Data and services</h3><p>Two markets run alongside every layer: the data that feeds AI, and the integrators and managed service providers who make it work.</p><p class="ask">Who holds the data, and who does the work?</p></article>
+          </div>
+          <div class="st-dots" id="dots"></div>
+        </div>
+        <div class="slabs" id="slabs" aria-hidden="true">
+          <div class="pillar d"><span>Data</span></div><div class="pillar s"><span>Services</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="method" class="sec">
+  <div class="wrap">
+    <div class="problem-head">
+      <div>
+        <div class="kicker" data-reveal>Method</div>
+        <h2 data-reveal>From source<br><em>to answer.</em></h2>
+      </div>
+      <p class="lede" data-reveal>Software helps us collect and compare. People decide what counts as a fact and what it means.</p>
+    </div>
+    <div class="steps" data-reveal>
+      <div><b>Collect</b><p>Official statistics, company accounts, tenders, news and interviews.</p></div>
+      <div><b>Filter</b><p>Weak sources, duplicates and anything we may not use drop out.</p></div>
+      <div><b>Compile</b><p>What is left goes into one profile per country, in the same order each time.</p></div>
+      <div><b>Process</b><p>Numbers get a scope, a date and a link before we compare them.</p></div>
+      <div><b>Interpret</b><p>We write down what it means, for whom, and how sure we are.</p></div>
+      <div><b>Publish</b><p>A second person checks every number, then it goes out.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="sample" class="sec">
+  <div class="wrap">
+    <div class="kicker" data-reveal>A small sample</div>
+    <h2 data-reveal>Pick a country.<br><em>Get the finding.</em></h2>
+    <article class="glass sample" data-reveal>
+      <div class="s-head">
+        <div><label for="country">Country</label><select id="country"></select></div>
+        <p class="small">Public data only. Our reports go further.</p>
+      </div>
+      <p class="s-find" id="find" aria-live="polite"></p>
+      <div class="s-two">
+        <div><h4>Enterprises using AI, %</h4><div class="keys"><span><i class="k1"></i><span id="k-country"></span></span><span><i class="k2"></i>EU</span></div><svg id="line" viewBox="0 0 460 250" role="img" aria-label="Share of enterprises using AI by year"></svg></div>
+        <div><h4>By company size, 2025, %</h4><div class="keys"><span><i class="k1"></i><span id="k-country2"></span></span><span><i class="k2"></i>EU</span></div><div id="sizes"></div></div>
+      </div>
+      <p class="src">Source: Eurostat, isoc_eb_ai, updated <span data-fig="updated">2026-06-15</span>. Selection, rounding and wording are ours, and Eurostat is not responsible for them. <span id="note"></span></p>
+    </article>
+  </div>
+</section>
+
+<section id="reports" class="sec">
+  <div class="wrap">
+    <div class="kicker" data-reveal>What you will get</div>
+    <h2 data-reveal>Short insights.<br><em>Full reports.</em></h2>
+    <div class="cards" data-stagger>
+      <article class="glass card spot"><h3>Free insights</h3><p>One question, one market, one clear answer. Published regularly and free to read.</p></article>
+      <article class="glass card spot"><h3>Full reports</h3><p>A market in depth: size, players, prices, rules and what is likely to change. In preparation.</p></article>
+      <article class="glass card spot"><h3>Web and PDF</h3><p>Interactive pages where you can follow a number to its source, and a PDF to send around.</p></article>
+    </div>
+    <div class="rules">
+      <div data-reveal><h3>We show the source</h3><p>Every number carries its publisher, its date and what it covers.</p></div>
+      <div data-reveal><h3>We say what we do not know</h3><p>Some countries publish little. A gap in the data is a finding too, so we print it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="final sec">
+  <div class="wrap">
+    <h2 data-reveal>Which market do you <em>need to understand?</em></h2>
+    <p class="lede" data-reveal>We are choosing what to cover first. Tell us what you are missing.</p>
+    <div class="cta" data-reveal><a class="btn primary" href="mailto:info@chernov.io?subject=Analytics"><span>Write to us</span><span class="arr">→</span></a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><div class="brand"><span>Chernov Analytics</span></div><p>A project of <a href="https://chernov.io">Chernov Consulting</a>, led by Anton Chernov, INSEAD Global Executive MBA ’27.</p></div>
+    <p>This page sets no cookies and loads nothing from other sites. <a href="https://chernov.io/privacy.html">Privacy</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,492 @@
+{
+ "updated": "2026-06-15",
+ "years": [
+  "2021",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "eu": {
+  "name": "European Union - 27 countries (from 2020)",
+  "all": [
+   7.65,
+   8.06,
+   13.48,
+   19.95
+  ],
+  "breaks": [],
+  "small": 17.0,
+  "medium": 30.36,
+  "large": 55.03
+ },
+ "countries": [
+  {
+   "code": "DK",
+   "name": "Denmark",
+   "all": [
+    23.89,
+    15.17,
+    27.58,
+    42.03
+   ],
+   "breaks": [],
+   "small": 37.45,
+   "medium": 58.27,
+   "large": 74.52
+  },
+  {
+   "code": "FI",
+   "name": "Finland",
+   "all": [
+    15.79,
+    15.1,
+    24.37,
+    37.82
+   ],
+   "breaks": [],
+   "small": 33.51,
+   "medium": 51.35,
+   "large": 79.4
+  },
+  {
+   "code": "SE",
+   "name": "Sweden",
+   "all": [
+    9.92,
+    10.37,
+    25.09,
+    35.04
+   ],
+   "breaks": [
+    "2023"
+   ],
+   "small": 30.74,
+   "medium": 49.6,
+   "large": 71.87
+  },
+  {
+   "code": "BE",
+   "name": "Belgium",
+   "all": [
+    10.32,
+    13.81,
+    24.71,
+    34.54
+   ],
+   "breaks": [],
+   "small": 28.82,
+   "medium": 54.49,
+   "large": 76.41
+  },
+  {
+   "code": "LU",
+   "name": "Luxembourg",
+   "all": [
+    13.0,
+    14.45,
+    23.73,
+    33.61
+   ],
+   "breaks": [],
+   "small": 30.48,
+   "medium": 43.68,
+   "large": 57.97
+  },
+  {
+   "code": "NL",
+   "name": "Netherlands",
+   "all": [
+    13.1,
+    14.1,
+    23.06,
+    33.21
+   ],
+   "breaks": [
+    "2025"
+   ],
+   "small": 28.76,
+   "medium": 46.62,
+   "large": 67.64
+  },
+  {
+   "code": "AT",
+   "name": "Austria",
+   "all": [
+    8.83,
+    10.79,
+    20.27,
+    29.95
+   ],
+   "breaks": [],
+   "small": 26.18,
+   "medium": 44.56,
+   "large": 68.26
+  },
+  {
+   "code": "NO",
+   "name": "Norway",
+   "all": [
+    10.82,
+    9.17,
+    20.77,
+    28.89
+   ],
+   "breaks": [],
+   "small": 25.2,
+   "medium": 45.34,
+   "large": 66.04
+  },
+  {
+   "code": "DE",
+   "name": "Germany",
+   "all": [
+    10.56,
+    11.55,
+    19.75,
+    25.97
+   ],
+   "breaks": [],
+   "small": 23.06,
+   "medium": 35.56,
+   "large": 56.99
+  },
+  {
+   "code": "EE",
+   "name": "Estonia",
+   "all": [
+    2.77,
+    5.19,
+    13.89,
+    23.4
+   ],
+   "breaks": [],
+   "small": 20.74,
+   "medium": 33.1,
+   "large": 52.9
+  },
+  {
+   "code": "SI",
+   "name": "Slovenia",
+   "all": [
+    11.73,
+    11.37,
+    20.89,
+    21.61
+   ],
+   "breaks": [],
+   "small": 18.29,
+   "medium": 30.62,
+   "large": 71.74
+  },
+  {
+   "code": "MT",
+   "name": "Malta",
+   "all": [
+    10.16,
+    13.17,
+    17.3,
+    21.51
+   ],
+   "breaks": [],
+   "small": 18.04,
+   "medium": 30.66,
+   "large": 51.75
+  },
+  {
+   "code": "LT",
+   "name": "Lithuania",
+   "all": [
+    4.45,
+    4.86,
+    8.76,
+    21.3
+   ],
+   "breaks": [],
+   "small": 18.06,
+   "medium": 30.36,
+   "large": 51.75
+  },
+  {
+   "code": "ES",
+   "name": "Spain",
+   "all": [
+    7.67,
+    9.18,
+    11.31,
+    20.27
+   ],
+   "breaks": [],
+   "small": 17.17,
+   "medium": 30.1,
+   "large": 57.46
+  },
+  {
+   "code": "IE",
+   "name": "Ireland",
+   "all": [
+    7.88,
+    8.01,
+    14.9,
+    19.64
+   ],
+   "breaks": [],
+   "small": 16.75,
+   "medium": 28.02,
+   "large": 57.27
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "all": [
+    6.67,
+    5.88,
+    9.91,
+    18.16
+   ],
+   "breaks": [
+    "2023"
+   ],
+   "small": 15.04,
+   "medium": 30.81,
+   "large": 58.01
+  },
+  {
+   "code": "SK",
+   "name": "Slovakia",
+   "all": [
+    5.19,
+    7.04,
+    10.78,
+    18.0
+   ],
+   "breaks": [],
+   "small": 15.59,
+   "medium": 23.05,
+   "large": 43.74
+  },
+  {
+   "code": "CZ",
+   "name": "Czechia",
+   "all": [
+    4.46,
+    5.9,
+    11.26,
+    17.6
+   ],
+   "breaks": [],
+   "small": 13.38,
+   "medium": 28.79,
+   "large": 54.1
+  },
+  {
+   "code": "IT",
+   "name": "Italy",
+   "all": [
+    6.17,
+    5.05,
+    8.2,
+    16.4
+   ],
+   "breaks": [],
+   "small": 14.23,
+   "medium": 27.62,
+   "large": 53.09
+  },
+  {
+   "code": "HR",
+   "name": "Croatia",
+   "all": [
+    8.74,
+    7.89,
+    11.76,
+    15.19
+   ],
+   "breaks": [],
+   "small": 12.77,
+   "medium": 25.5,
+   "large": 39.57
+  },
+  {
+   "code": "LV",
+   "name": "Latvia",
+   "all": [
+    3.72,
+    4.53,
+    8.83,
+    12.21
+   ],
+   "breaks": [],
+   "small": 9.77,
+   "medium": 19.78,
+   "large": 47.09
+  },
+  {
+   "code": "PT",
+   "name": "Portugal",
+   "all": [
+    7.2,
+    7.86,
+    8.63,
+    11.54
+   ],
+   "breaks": [],
+   "small": 9.43,
+   "medium": 18.21,
+   "large": 49.15
+  },
+  {
+   "code": "BA",
+   "name": "Bosnia and Herzegovina",
+   "all": [
+    2.07,
+    5.34,
+    6.36,
+    10.78
+   ],
+   "breaks": [],
+   "small": 10.44,
+   "medium": 10.63,
+   "large": 18.6
+  },
+  {
+   "code": "HU",
+   "name": "Hungary",
+   "all": [
+    2.98,
+    3.68,
+    7.41,
+    10.37
+   ],
+   "breaks": [],
+   "small": 8.7,
+   "medium": 15.34,
+   "large": 39.99
+  },
+  {
+   "code": "RS",
+   "name": "Serbia",
+   "all": [
+    0.9,
+    1.82,
+    6.95,
+    10.12
+   ],
+   "breaks": [],
+   "small": 9.43,
+   "medium": 11.07,
+   "large": 18.33
+  },
+  {
+   "code": "ME",
+   "name": "Montenegro",
+   "all": [
+    3.34,
+    5.61,
+    7.91,
+    10.05
+   ],
+   "breaks": [],
+   "small": null,
+   "medium": 8.85,
+   "large": null
+  },
+  {
+   "code": "CY",
+   "name": "Cyprus",
+   "all": [
+    2.59,
+    4.67,
+    7.9,
+    9.27
+   ],
+   "breaks": [],
+   "small": 7.72,
+   "medium": 15.31,
+   "large": 35.07
+  },
+  {
+   "code": "AL",
+   "name": "Albania",
+   "all": [
+    3.67,
+    null,
+    8.91,
+    8.99
+   ],
+   "breaks": [],
+   "small": 7.9,
+   "medium": 12.66,
+   "large": 24.78
+  },
+  {
+   "code": "EL",
+   "name": "Greece",
+   "all": [
+    2.61,
+    3.98,
+    9.81,
+    8.93
+   ],
+   "breaks": [],
+   "small": 7.33,
+   "medium": 15.18,
+   "large": 37.58
+  },
+  {
+   "code": "BG",
+   "name": "Bulgaria",
+   "all": [
+    3.29,
+    3.62,
+    6.47,
+    8.55
+   ],
+   "breaks": [],
+   "small": 7.17,
+   "medium": 13.3,
+   "large": 26.18
+  },
+  {
+   "code": "PL",
+   "name": "Poland",
+   "all": [
+    2.86,
+    3.67,
+    5.9,
+    8.36
+   ],
+   "breaks": [],
+   "small": 5.79,
+   "medium": 14.77,
+   "large": 45.81
+  },
+  {
+   "code": "TR",
+   "name": "Türkiye",
+   "all": [
+    2.69,
+    5.51,
+    4.42,
+    7.41
+   ],
+   "breaks": [],
+   "small": 6.55,
+   "medium": 9.39,
+   "large": 23.47
+  },
+  {
+   "code": "RO",
+   "name": "Romania",
+   "all": [
+    1.38,
+    1.51,
+    3.07,
+    5.21
+   ],
+   "breaks": [],
+   "small": 4.13,
+   "medium": 7.79,
+   "large": 20.75
+  }
+ ]
+}

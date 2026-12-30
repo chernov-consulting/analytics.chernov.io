@@ -1,0 +1,26 @@
+[project]
+name = "analytics-landing"
+version = "0.1.0"
+description = "Landing page for analytics.chernov.io."
+authors = [{ name = "Anton Chernov", email = "anton@chernov.io" }]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["invoke>=2.2.0", "loguru>=0.7.0", "certifi>=2024.0.0"]
+
+[dependency-groups]
+dev = ["ruff>=0.8.0", "pytest>=8.0.0"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

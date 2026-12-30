@@ -1,0 +1,4 @@
+# The page asks search engines not to list it (robots meta tag in index.html).
+# They must be allowed to fetch it, or they never see that request.
+User-agent: *
+Allow: /

@@ -1,0 +1,9 @@
+---
+description: Versioning for this project
+alwaysApply: true
+---
+
+# Versioning
+
+`vMAJOR.MINOR`. The first `## vX.Y` heading in `CHANGELOG.md` is the source of truth and `pyproject.toml` follows.
+Bump with `uv run invoke release.bump --note "..."` when a report is published or the structure or tooling changes. Do not bump for notes, research or wording.
